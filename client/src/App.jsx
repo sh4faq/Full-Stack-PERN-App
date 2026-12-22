@@ -1,7 +1,8 @@
 import { useState, useEffect, useRef } from 'react'
 import './App.css'
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001'
+// npm run dev talks to the local server. A hosted build needs VITE_API_URL.
+const API_URL = import.meta.env.VITE_API_URL || (import.meta.env.DEV ? 'http://localhost:3001' : '')
 
 // Country to flag emoji mapping
 const countryFlags = {
@@ -578,6 +579,10 @@ function App() {
 
   // Fetch merchants
   const fetchMerchants = async () => {
+    if (!API_URL) {
+      setError('The demo server is offline. You can run the app on your own machine with the steps in the GitHub README.')
+      return
+    }
     setLoading(true)
     setError(null)
     try {

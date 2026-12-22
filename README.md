@@ -122,7 +122,7 @@ npm install
 npm run dev
 ```
 
-The app will open at http://localhost:5173 and talk to the API on http://localhost:3001. To use another address, set `VITE_API_URL` in `client/.env`.
+The app will open at http://localhost:5173 and talk to the API on http://localhost:3001. To use another address, or to host a build, set `VITE_API_URL` in `client/.env`.
 
 ## API Endpoints
 
