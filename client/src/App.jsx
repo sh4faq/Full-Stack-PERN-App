@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react'
 import './App.css'
 
-const API_URL = 'https://full-stack-pern-app-production.up.railway.app'
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001'
 
 // Country to flag emoji mapping
 const countryFlags = {

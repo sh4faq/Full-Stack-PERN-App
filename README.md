@@ -2,11 +2,7 @@
 
 A full-stack CRUD application for managing merchant data, built with the PERN stack (PostgreSQL, Express, React, Node.js).
 
-## Live Demo
-
-**Frontend:** https://full-stack-pern-app.vercel.app/
-
-**Backend API:** https://full-stack-pern-app-production.up.railway.app/merchants
+The hosted server has been taken down, so run it on your own machine with the steps under [Installation & Setup](#installation--setup).
 
 ## Project Overview
 
@@ -30,7 +26,7 @@ This is a merchant management system where you can add, view, edit, and delete m
 - **Bulk Actions** select multiple merchants and delete at once
 - **Duplicate Detection** warns when adding a merchant that already exists
 - **Activity Log** track recent actions (create, update, delete, export)
-- **Keyboard Shortcuts** Ctrl+N (new), Ctrl+E (export), Ctrl+D (dark mode), Escape (cancel)
+- **Keyboard Shortcuts** Ctrl+E (export), Ctrl+D (dark mode), Escape (cancel)
 - **Statistics dashboard** showing totals, active count, countries, favorites
 - **Responsive design** that works on mobile devices
 
@@ -48,19 +44,18 @@ This is a merchant management system where you can add, view, edit, and delete m
 - CORS for cross-origin requests
 
 ### Deployment
-- Frontend: Vercel
-- Backend + Database: Railway
+- Was hosted on Vercel (frontend) and Railway (backend and database)
 
 ## Installation & Setup
 
 ### Prerequisites
-- Node.js (v18 or higher)
+- Node.js 20.19 or newer, or 22.12 or newer
 - PostgreSQL installed locally
 - Git
 
 ### Database Setup
 
-1. Open your PostgreSQL client (psql or pgAdmin)
+1. Open `psql` (the `\c` line below only works there)
 2. Run the following SQL:
 
 ```sql
@@ -127,7 +122,7 @@ npm install
 npm run dev
 ```
 
-The app will open at http://localhost:5173
+The app will open at http://localhost:5173 and talk to the API on http://localhost:3001. To use another address, set `VITE_API_URL` in `client/.env`.
 
 ## API Endpoints
 
@@ -195,7 +190,6 @@ If I had more time, I would add:
 - User authentication so different users can have their own merchants
 - Pagination for when there are many merchants
 - Data visualization with charts showing merchants by country
-- Batch import from CSV files
 - Drag and drop to reorder merchants
 - More detailed merchant profiles with contact info
 

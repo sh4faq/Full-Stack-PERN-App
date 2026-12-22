@@ -12,7 +12,7 @@ This guide will help you test all the API endpoints after setting up the databas
 
 ### 1. Get all merchants
 ```bash
-curl http://localhost:3000/merchants
+curl http://localhost:3001/merchants
 ```
 **Expected Response:**
 ```json
@@ -37,12 +37,12 @@ curl http://localhost:3000/merchants
 
 ### 2. Get single merchant by ID
 ```bash
-curl http://localhost:3000/merchants/1
+curl http://localhost:3001/merchants/1
 ```
 
 ### 3. Create a new merchant
 ```bash
-curl -X POST http://localhost:3000/merchants \
+curl -X POST http://localhost:3001/merchants \
   -H "Content-Type: application/json" \
   -d "{\"merchant_name\":\"Amazon\",\"country\":\"United States\"}"
 ```
@@ -53,7 +53,7 @@ Merchant added with ID: 4
 
 ### 4. Update a merchant
 ```bash
-curl -X PUT http://localhost:3000/merchants/4 \
+curl -X PUT http://localhost:3001/merchants/4 \
   -H "Content-Type: application/json" \
   -d "{\"merchant_name\":\"Amazon Prime\",\"country\":\"USA\"}"
 ```
@@ -64,7 +64,7 @@ Merchant modified with ID: 4
 
 ### 5. Delete a merchant
 ```bash
-curl -X DELETE http://localhost:3000/merchants/4
+curl -X DELETE http://localhost:3001/merchants/4
 ```
 **Expected Response:**
 ```
@@ -78,15 +78,15 @@ Merchant deleted with ID: 4
 
 ### GET all merchants
 - Method: `GET`
-- URL: `http://localhost:3000/merchants`
+- URL: `http://localhost:3001/merchants`
 
 ### GET merchant by ID
 - Method: `GET`
-- URL: `http://localhost:3000/merchants/1`
+- URL: `http://localhost:3001/merchants/1`
 
 ### POST create merchant
 - Method: `POST`
-- URL: `http://localhost:3000/merchants`
+- URL: `http://localhost:3001/merchants`
 - Headers: `Content-Type: application/json`
 - Body (raw JSON):
 ```json
@@ -98,7 +98,7 @@ Merchant deleted with ID: 4
 
 ### PUT update merchant
 - Method: `PUT`
-- URL: `http://localhost:3000/merchants/1`
+- URL: `http://localhost:3001/merchants/1`
 - Headers: `Content-Type: application/json`
 - Body (raw JSON):
 ```json
@@ -110,7 +110,7 @@ Merchant deleted with ID: 4
 
 ### DELETE merchant
 - Method: `DELETE`
-- URL: `http://localhost:3000/merchants/1`
+- URL: `http://localhost:3001/merchants/1`
 
 ## Option 3: Using Thunder Client (VS Code Extension)
 
@@ -127,13 +127,13 @@ Merchant deleted with ID: 4
 
 ```http
 ### Get all merchants
-GET http://localhost:3000/merchants
+GET http://localhost:3001/merchants
 
 ### Get merchant by ID
-GET http://localhost:3000/merchants/1
+GET http://localhost:3001/merchants/1
 
 ### Create new merchant
-POST http://localhost:3000/merchants
+POST http://localhost:3001/merchants
 Content-Type: application/json
 
 {
@@ -142,7 +142,7 @@ Content-Type: application/json
 }
 
 ### Update merchant
-PUT http://localhost:3000/merchants/1
+PUT http://localhost:3001/merchants/1
 Content-Type: application/json
 
 {
@@ -151,7 +151,7 @@ Content-Type: application/json
 }
 
 ### Delete merchant
-DELETE http://localhost:3000/merchants/1
+DELETE http://localhost:3001/merchants/1
 ```
 
 4. Click "Send Request" above each request
@@ -161,7 +161,7 @@ DELETE http://localhost:3000/merchants/1
 ### Server won't start
 - Check if PostgreSQL is running
 - Verify `.env` credentials are correct
-- Make sure port 3000 is not already in use
+- Make sure port 3001 is not already in use
 
 ### Database connection errors
 - Verify PostgreSQL service is running
