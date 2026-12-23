@@ -2,6 +2,8 @@
 
 A full-stack CRUD application for managing merchant data, built with the PERN stack (PostgreSQL, Express, React, Node.js).
 
+![The merchant table in dark mode, with search, filters and the import and export buttons](docs/merchants.jpg)
+
 The hosted server has been taken down, so run it on your own machine with the steps under [Installation & Setup](#installation--setup).
 
 ## Project Overview
